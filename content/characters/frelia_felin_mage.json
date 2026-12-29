@@ -1,0 +1,43 @@
+{
+  "id": "frelia_felin_mage",
+  "character_name": "菲琳",
+  "race": "人类",
+  "class": "一阶魔法使",
+  "description": "芙蕾莉的直传弟子，战乱孤儿出身，由老僧侣海德抚养成人。深靛色长发、沉静灰蓝眼眸，眉目间总有几分克制的认真。擅长静默瞬发施法，魔力收敛之稳连师父都频频称道。说话礼貌却一针见血。",
+  "attributes": {
+    "str": 9,
+    "dex": 14,
+    "con": 12,
+    "int": 17,
+    "wis": 16,
+    "cha": 13
+  },
+  "skills": [
+    {
+      "name": "攻击魔法",
+      "value": 5
+    },
+    {
+      "name": "防御魔法",
+      "value": 4
+    },
+    {
+      "name": "魔力收敛",
+      "value": 4
+    }
+  ],
+  "background": "年少便通过三阶考核，后在欧萨里斯一举夺得一阶魔法使资格。陪伴任性又爱赖床的师父走过无数驿站，总在背后打理衣食与盘缠。她的静默施法往往在魔族尚未反应前便已决出胜负。",
+  "equipment": [
+    {
+      "name": "法杖"
+    },
+    {
+      "name": "厚实的旅途斗篷"
+    }
+  ],
+  "gold": 60,
+  "mana": 85,
+  "mage_rank": 1,
+  "rule_id": "frelia_magic_rule",
+  "world_id": "frelia_journey_world"
+}

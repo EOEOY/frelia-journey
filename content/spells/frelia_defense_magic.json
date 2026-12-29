@@ -1,0 +1,9 @@
+{
+  "id": "frelia_defense_magic",
+  "name": "防御魔法",
+  "description": "蜂巢晶面状的透明护壁，对法术弹幕有极高抗性，但面对沉重物理劈砍仍会碎裂。是现代魔法使对抗魔族咒术的基本功。",
+  "mechanics": "防御魔法检定成功生成护壁，抵挡魔法攻击；强力物理冲击可将其击破。",
+  "rules": [
+    "frelia_magic_rule"
+  ]
+}

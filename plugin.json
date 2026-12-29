@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "content_schema_version": 2,
+  "locale_schema_version": 1,
+  "default_locale": "zh-CN",
+  "supported_locales": [
+    "zh-CN"
+  ],
+  "id": "frelia-journey",
+  "name": "远行的芙蕾莉·旅途",
+  "version": "1.0.0",
+  "min_app_version": "2.5.0",
+  "description": "原创奇幻长旅冒险规则包：灾厄终结后的漫长北行、魔法使阶位、解析魔法、魔力收敛与魔族冲突。启用后创建游戏即可选择本世界与规则。",
+  "compatible_rulesets": [
+    "frelia_magic_rule"
+  ],
+  "plugin_type": "content-pack",
+  "content_profile": "content-pack",
+  "content_delivery_mode": "legacy_autoimport",
+  "license": "MIT",
+  "config_schema": "config.schema.json",
+  "capabilities": [
+    "content.rule",
+    "content.world",
+    "content.character-template"
+  ],
+  "permissions": [
+    "plugin.config",
+    "content.read",
+    "content.import"
+  ],
+  "contributes": {
+    "rules": [
+      "content/rules/*.json"
+    ],
+    "world_templates": [
+      "content/worlds/*.json"
+    ],
+    "character_templates": [
+      "content/characters/*.json"
+    ],
+    "npcs": [
+      "content/npc/*.json"
+    ],
+    "items": [
+      "content/items/*.json"
+    ],
+    "spells": [
+      "content/spells/*.json"
+    ],
+    "classes": [
+      "content/classes/*.json"
+    ]
+  },
+  "docs": "README_CN.md"
+}

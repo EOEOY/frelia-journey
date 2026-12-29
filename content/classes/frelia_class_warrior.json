@@ -1,0 +1,9 @@
+{
+  "id": "frelia_class_warrior",
+  "name": "战士",
+  "description": "以武艺与体魄为伴的旅人。矮人铁匠的传人、山间武村的后裔，在法术交锋的缝隙里，用战斧劈开一切阻碍。",
+  "mechanics": "擅长近战与体魄；在队伍中承担正面接敌与破防。",
+  "rules": [
+    "frelia_magic_rule"
+  ]
+}

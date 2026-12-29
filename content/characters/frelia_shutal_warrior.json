@@ -1,0 +1,39 @@
+{
+  "id": "frelia_shutal_warrior",
+  "character_name": "休塔尔",
+  "race": "人类",
+  "class": "战士",
+  "description": "矮人老兵艾尔森的弟子，惯使沉重战斧。一头醒目的赤褐色短发，身形魁梧结实，曾独自击退盘踞山谷的赤鳞火蜥、一斧劈裂岩壁。外表可靠，遇事却常先打退堂鼓，关键时刻绝不退半步。",
+  "attributes": {
+    "str": 17,
+    "dex": 14,
+    "con": 16,
+    "int": 10,
+    "wis": 12,
+    "cha": 12
+  },
+  "skills": [
+    {
+      "name": "近战",
+      "value": 5
+    },
+    {
+      "name": "防御魔法",
+      "value": 2
+    }
+  ],
+  "background": "出身铁斧战士村，少年时总被严厉的父兄轻视，故乡遭袭那夜的逃离成了他多年的心结。加入芙蕾莉的北行队伍后，他学会了直面恐惧、挡在同伴身前，也渐渐与过去的自己和解。",
+  "equipment": [
+    {
+      "name": "长柄战斧"
+    },
+    {
+      "name": "锻铁护肩"
+    }
+  ],
+  "gold": 30,
+  "mana": 20,
+  "mage_rank": 5,
+  "rule_id": "frelia_magic_rule",
+  "world_id": "frelia_journey_world"
+}
